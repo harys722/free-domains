@@ -719,5 +719,12 @@
     "description": "Free name.podu.dev subdomains for developers. Sign in with GitHub or GitLab and claim a name in about a minute, no pull request needed.",
     "repo": "podu-dev/app",
     "available": true
+  },
+  {
+    "name": "loves.motorcycles",
+    "url": "https://loves.motorcycles/",
+    "description": "Free silly loves.motorcycles subdomains for motorcycle enthusiasts.",
+    "repo": "free-names/loves.motorcycles",
+    "available": true
   }
 ]
