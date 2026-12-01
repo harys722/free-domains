@@ -712,5 +712,12 @@
     "description": "Free 'yourname.prod.page' subdomain with HTTPS and up to 10 DNS records (A, AAAA, CNAME, TXT, MX), one sub-address per app. Hosting for websites, Docker containers and apps included, servers in Germany. Free blitz.cloud account, no card.",
     "repo": null,
     "available": true
+  },
+  {
+    "name": "podu.dev",
+    "url": "https://www.podu.dev/",
+    "description": "Free name.podu.dev subdomains for developers. Sign in with GitHub or GitLab and claim a name in about a minute, no pull request needed.",
+    "repo": "podu-dev/app",
+    "available": true
   }
 ]
