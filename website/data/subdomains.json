@@ -564,7 +564,7 @@
     "url": "https://is-a.ru/",
     "description": "Free name.is-a.ru subdomains for developers, via application form.",
     "repo": null,
-    "available": true
+    "available": false
   },
   {
     "name": "dedyn.io (deSEC)",
@@ -711,7 +711,7 @@
     "url": "https://get.prod.page",
     "description": "Free 'yourname.prod.page' subdomain with HTTPS and up to 10 DNS records (A, AAAA, CNAME, TXT, MX), one sub-address per app. Hosting for websites, Docker containers and apps included, servers in Germany. Free blitz.cloud account, no card.",
     "repo": null,
-    "available": true
+    "available": false
   },
   {
     "name": "podu.dev",
