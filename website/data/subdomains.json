@@ -726,5 +726,12 @@
     "description": "Free silly loves.motorcycles subdomains for motorcycle enthusiasts.",
     "repo": "free-names/loves.motorcycles",
     "available": true
+  },
+  {
+    "name": "owns-a.link",
+    "url": "https://owns-a.link/",
+    "description": "Claim a free .owns-a.link subdomain for your portfolio, project, or whatever you’re making.",
+    "repo": "owns-a-link/register",
+    "available": true
   }
 ]
