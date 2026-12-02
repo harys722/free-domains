@@ -35,9 +35,9 @@
 
   📋 All Domains Services: **104**
   &bull;
-  ✅ Available: **75**
+  ✅ Available: **73**
   &bull;
-  ❌ Unavailable: **29**
+  ❌ Unavailable: **31**
 
 </div>
 
@@ -97,7 +97,6 @@
  | [DuckDNS](https://www.duckdns.org/) | Free dynamic DNS subdomains under duckdns.org. | — | ✅ |
  | [dynv6](https://dynv6.com/) | Free IPv4 and IPv6 dynamic DNS hostnames, or delegate your own domain. | — | ✅ |
  | [FreeMyIP](https://freemyip.com/) | Free dynamic DNS under freemyip.com, with no login or expiration. | — | ✅ |
- | [is-a.ru](https://is-a.ru/) | Free name.is-a.ru subdomains for developers, via application form. | — | ✅ |
  | [dedyn.io (deSEC)](https://desec.io/) | Free DNSSEC-secured dynamic DNS subdomains under dedyn.io. | [desec-io/desec-stack](https://github.com/desec-io/desec-stack) <br><br> ![GitHub stars](https://img.shields.io/github/stars/desec-io/desec-stack?style=flat&label=Stars) ![GitHub forks](https://img.shields.io/github/forks/desec-io/desec-stack?style=flat&label=Forks) | ✅ |
  | [EU.org](https://nic.eu.org/) | Free subdomain registration under eu.org, running since 1996. | — | ✅ |
  | [Intent Subdomains](https://int.yt/) | Intent provides premium subdomains with a focus on simplicity and longevity. Available free subdomain is .int.yt. | [intentfreedomain/FreeDomain](https://github.com/intentfreedomain/FreeDomain) <br><br> ![GitHub stars](https://img.shields.io/github/stars/intentfreedomain/FreeDomain?style=flat&label=Stars) ![GitHub forks](https://img.shields.io/github/forks/intentfreedomain/FreeDomain?style=flat&label=Forks) | ✅ |
@@ -118,7 +117,6 @@
  | [is-a.wiki](https://is-a.wiki/) | Grab your own cute .is-a.wiki subdomain. | [free-names/is-a-wiki](https://github.com/free-names/is-a-wiki) <br><br> ![GitHub stars](https://img.shields.io/github/stars/free-names/is-a-wiki?style=flat&label=Stars) ![GitHub forks](https://img.shields.io/github/forks/free-names/is-a-wiki?style=flat&label=Forks) | ✅ |
  | [nx1.lol](https://linkora.top) | Free developer subdomains for side projects. One free hostname, no card required. | [x1n-Q/LinkoraLocal](https://github.com/x1n-Q/LinkoraLocal) <br><br> ![GitHub stars](https://img.shields.io/github/stars/x1n-Q/LinkoraLocal?style=flat&label=Stars) ![GitHub forks](https://img.shields.io/github/forks/x1n-Q/LinkoraLocal?style=flat&label=Forks) | ✅ |
  | [the-dev.xyz](https://the-dev.xyz) | Free '*.the-dev.xyz' subdomains for developers via GitHub pull requests. | [tetoverse/register-the-dev.xyz](https://github.com/tetoverse/register-the-dev.xyz) <br><br> ![GitHub stars](https://img.shields.io/github/stars/tetoverse/register-the-dev.xyz?style=flat&label=Stars) ![GitHub forks](https://img.shields.io/github/forks/tetoverse/register-the-dev.xyz?style=flat&label=Forks) | ✅ |
- | [prod.page](https://get.prod.page) | Free 'yourname.prod.page' subdomain with HTTPS and up to 10 DNS records (A, AAAA, CNAME, TXT, MX), one sub-address per app. Hosting for websites, Docker containers and apps included, servers in Germany. Free blitz.cloud account, no card. | — | ✅ |
  | [podu.dev](https://www.podu.dev/) | Free name.podu.dev subdomains for developers. Sign in with GitHub or GitLab and claim a name in about a minute, no pull request needed. | [podu-dev/app](https://github.com/podu-dev/app) <br><br> ![GitHub stars](https://img.shields.io/github/stars/podu-dev/app?style=flat&label=Stars) ![GitHub forks](https://img.shields.io/github/forks/podu-dev/app?style=flat&label=Forks) | ✅ |
  | [loves.motorcycles](https://loves.motorcycles/) | Free silly loves.motorcycles subdomains for motorcycle enthusiasts. | [free-names/loves.motorcycles](https://github.com/free-names/loves.motorcycles) <br><br> ![GitHub stars](https://img.shields.io/github/stars/free-names/loves.motorcycles?style=flat&label=Stars) ![GitHub forks](https://img.shields.io/github/forks/free-names/loves.motorcycles?style=flat&label=Forks) | ✅ |
  | [Domains Project](https://getyourfree.space/) | Free developer subdomains under owns.it.com, with more domains coming soon. | [domainsproject/register](https://github.com/domainsproject/register) <br><br> ![GitHub stars](https://img.shields.io/github/stars/domainsproject/register?style=flat&label=Stars) ![GitHub forks](https://img.shields.io/github/forks/domainsproject/register?style=flat&label=Forks) | ❌ |
@@ -150,6 +148,8 @@
  | [twente.me](https://twente.me/) | Twente.me is the Twente community domain. If you're building a website for an organization, event, place, etc., in the innovative region of Twente in Overijssel, you can get a free yourname.twente.me domain for it. | [twente-me/twente.me](https://github.com/twente-me/twente.me) <br><br> ![GitHub stars](https://img.shields.io/github/stars/twente-me/twente.me?style=flat&label=Stars) ![GitHub forks](https://img.shields.io/github/forks/twente-me/twente.me?style=flat&label=Forks) | ❌ |
  | [makesome.cool](https://makesome.cool/) | Free subdomains for your interesting open-source projects. Join us and “Make Some Cool” | [1834423612/makesome.cool](https://github.com/1834423612/makesome.cool) <br><br> ![GitHub stars](https://img.shields.io/github/stars/1834423612/makesome.cool?style=flat&label=Stars) ![GitHub forks](https://img.shields.io/github/forks/1834423612/makesome.cool?style=flat&label=Forks) | ❌ |
  | [singlebucks.live](https://www.singlebucks.live/) | Free singlebucks.live Domain Name for all. | [MOHAMMADSHAIBAZQAISAR/get_free_domain](https://github.com/MOHAMMADSHAIBAZQAISAR/get_free_domain) <br><br> ![GitHub stars](https://img.shields.io/github/stars/MOHAMMADSHAIBAZQAISAR/get_free_domain?style=flat&label=Stars) ![GitHub forks](https://img.shields.io/github/forks/MOHAMMADSHAIBAZQAISAR/get_free_domain?style=flat&label=Forks) | ❌ |
+ | [is-a.ru](https://is-a.ru/) | Free name.is-a.ru subdomains for developers, via application form. | — | ❌ |
+ | [prod.page](https://get.prod.page) | Free 'yourname.prod.page' subdomain with HTTPS and up to 10 DNS records (A, AAAA, CNAME, TXT, MX), one sub-address per app. Hosting for websites, Docker containers and apps included, servers in Germany. Free blitz.cloud account, no card. | — | ❌ |
  <!-- END LIST -->
 
 <hr>
