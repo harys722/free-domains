@@ -733,5 +733,12 @@
     "description": "Claim a free .owns-a.link subdomain for your portfolio, project, or whatever you’re making.",
     "repo": "owns-a-link/register",
     "available": true
+  },
+  {
+    "name": "eu1z.com",
+    "url": "https://eu1z.com/",
+    "description": "Free yourname.eu1z.net, .eu1z.app, .eu1z.dev or .eu1z.io subdomains for sites hosted on GitHub Pages, Cloudflare Pages, Netlify, Vercel or Railway. Sign in with GitHub and fill in a form, no pull request needed.",
+    "repo": null,
+    "available": true
   }
 ]
