@@ -33,9 +33,9 @@
 <div align="center">
   <h2>List of Free Domains Services</h2>
 
-  📋 All Domains Services: **105**
+  📋 All Domains Services: **106**
   &bull;
-  ✅ Available: **74**
+  ✅ Available: **75**
   &bull;
   ❌ Unavailable: **31**
 
@@ -120,6 +120,7 @@
  | [podu.dev](https://www.podu.dev/) | Free name.podu.dev subdomains for developers. Sign in with GitHub or GitLab and claim a name in about a minute, no pull request needed. | [podu-dev/app](https://github.com/podu-dev/app) <br><br> ![GitHub stars](https://img.shields.io/github/stars/podu-dev/app?style=flat&label=Stars) ![GitHub forks](https://img.shields.io/github/forks/podu-dev/app?style=flat&label=Forks) | ✅ |
  | [loves.motorcycles](https://loves.motorcycles/) | Free silly loves.motorcycles subdomains for motorcycle enthusiasts. | [free-names/loves.motorcycles](https://github.com/free-names/loves.motorcycles) <br><br> ![GitHub stars](https://img.shields.io/github/stars/free-names/loves.motorcycles?style=flat&label=Stars) ![GitHub forks](https://img.shields.io/github/forks/free-names/loves.motorcycles?style=flat&label=Forks) | ✅ |
  | [owns-a.link](https://owns-a.link/) | Claim a free .owns-a.link subdomain for your portfolio, project, or whatever you’re making. | [owns-a-link/register](https://github.com/owns-a-link/register) <br><br> ![GitHub stars](https://img.shields.io/github/stars/owns-a-link/register?style=flat&label=Stars) ![GitHub forks](https://img.shields.io/github/forks/owns-a-link/register?style=flat&label=Forks) | ✅ |
+ | [eu1z.com](https://eu1z.com/) | Free yourname.eu1z.net, .eu1z.app, .eu1z.dev or .eu1z.io subdomains for sites hosted on GitHub Pages, Cloudflare Pages, Netlify, Vercel or Railway. Sign in with GitHub and fill in a form, no pull request needed. | — | ✅ |
  | [Domains Project](https://getyourfree.space/) | Free developer subdomains under owns.it.com, with more domains coming soon. | [domainsproject/register](https://github.com/domainsproject/register) <br><br> ![GitHub stars](https://img.shields.io/github/stars/domainsproject/register?style=flat&label=Stars) ![GitHub forks](https://img.shields.io/github/forks/domainsproject/register?style=flat&label=Forks) | ❌ |
  | [is-a.shop](https://is-a.shop/) | Get is-a.shop subdomain for your shop. | [is-a-shop/register](https://github.com/is-a-shop/register) <br><br> ![GitHub stars](https://img.shields.io/github/stars/is-a-shop/register?style=flat&label=Stars) ![GitHub forks](https://img.shields.io/github/forks/is-a-shop/register?style=flat&label=Forks) | ❌ |
  | [openalias.xyz](https://openalias.xyz/) | Free developer subdomains: hi-dev.pro & dev-at.net for your website. | — | ❌ |
