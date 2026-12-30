@@ -33,9 +33,9 @@
 <div align="center">
   <h2>List of Free Domains Services</h2>
 
-  📋 All Domains Services: **107**
+  📋 All Domains Services: **108**
   &bull;
-  ✅ Available: **76**
+  ✅ Available: **77**
   &bull;
   ❌ Unavailable: **31**
 
@@ -122,6 +122,7 @@
  | [owns-a.link](https://owns-a.link/) | Claim a free .owns-a.link subdomain for your portfolio, project, or whatever you’re making. | [owns-a-link/register](https://github.com/owns-a-link/register) <br><br> ![GitHub stars](https://img.shields.io/github/stars/owns-a-link/register?style=flat&label=Stars) ![GitHub forks](https://img.shields.io/github/forks/owns-a-link/register?style=flat&label=Forks) | ✅ |
  | [eu1z.com](https://eu1z.com/) | Free yourname.eu1z.net, .eu1z.app, .eu1z.dev or .eu1z.io subdomains for sites hosted on GitHub Pages, Cloudflare Pages, Netlify, Vercel or Railway. Sign in with GitHub and fill in a form, no pull request needed. | — | ✅ |
  | [coml.lc](https://coml.lc/) | 2 free YourName.coml.lc names, full DNS control, SRV, Dynamic DNS, redirects, MCP | — | ✅ |
+ | [zonu.org](https://nic.zonu.org/) | Free subdomains on zonu.org, lo.mk, 0484848.xyz, and 4242000.xyz (4+ chars, 1 free/account). Full DNS (A/AAAA/CNAME/TXT/NS/Wildcard), DDNS (/nic/update), REST API, webhooks, DNSSEC, auto TLS, and ACME DNS-01 hook. No phone/KYC required. | — | ✅ |
  | [Domains Project](https://getyourfree.space/) | Free developer subdomains under owns.it.com, with more domains coming soon. | [domainsproject/register](https://github.com/domainsproject/register) <br><br> ![GitHub stars](https://img.shields.io/github/stars/domainsproject/register?style=flat&label=Stars) ![GitHub forks](https://img.shields.io/github/forks/domainsproject/register?style=flat&label=Forks) | ❌ |
  | [is-a.shop](https://is-a.shop/) | Get is-a.shop subdomain for your shop. | [is-a-shop/register](https://github.com/is-a-shop/register) <br><br> ![GitHub stars](https://img.shields.io/github/stars/is-a-shop/register?style=flat&label=Stars) ![GitHub forks](https://img.shields.io/github/forks/is-a-shop/register?style=flat&label=Forks) | ❌ |
  | [openalias.xyz](https://openalias.xyz/) | Free developer subdomains: hi-dev.pro & dev-at.net for your website. | — | ❌ |
