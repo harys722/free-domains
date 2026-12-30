@@ -754,5 +754,12 @@
     "description": "Free subdomains on zonu.org, lo.mk, 0484848.xyz, and 4242000.xyz (4+ chars, 1 free/account). Full DNS (A/AAAA/CNAME/TXT/NS/Wildcard), DDNS (/nic/update), REST API, webhooks, DNSSEC, auto TLS, and ACME DNS-01 hook. No phone/KYC required.",
     "repo": null,
     "available": true
+  },
+  {
+    "name": "aclclouds.online",
+    "url": "https://aclclouds.com/en/free-subdomain",
+    "description": "A free subdomain nom.aclclouds.online gives your Minecraft server, VPS, website or bot an address of its own, with a real DNS dashboard. No credit card, one per account, up to 50 records.",
+    "repo": null,
+    "available": true
   }
 ]
