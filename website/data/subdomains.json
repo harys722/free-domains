@@ -747,5 +747,12 @@
     "description": "2 free YourName.coml.lc names, full DNS control, SRV, Dynamic DNS, redirects, MCP",
     "repo": null,
     "available": true
+  },
+  {
+    "name": "zonu.org",
+    "url": "https://nic.zonu.org/",
+    "description": "Free subdomains on zonu.org, lo.mk, 0484848.xyz, and 4242000.xyz (4+ chars, 1 free/account). Full DNS (A/AAAA/CNAME/TXT/NS/Wildcard), DDNS (/nic/update), REST API, webhooks, DNSSEC, auto TLS, and ACME DNS-01 hook. No phone/KYC required.",
+    "repo": null,
+    "available": true
   }
 ]
